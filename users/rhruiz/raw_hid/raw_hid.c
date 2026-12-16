@@ -54,7 +54,7 @@ void raw_hid_receive(uint8_t *data, uint8_t length) {
 
         case id_rgblight_color: {
 #if defined(RGBLIGHT_ENABLE)
-            uint16_t hue = command_data[0];
+            uint8_t hue = command_data[0];
             uint8_t sat = command_data[1];
             rhruiz_change_leds_to(hue, sat);
 #endif
