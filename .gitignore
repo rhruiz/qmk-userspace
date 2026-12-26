@@ -14,3 +14,4 @@
 compile_commands.json
 .clangd/
 .cache/
+/keyboards/crkbd/keymaps/rhruiz4/layouts/
